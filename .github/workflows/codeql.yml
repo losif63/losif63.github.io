@@ -10,6 +10,7 @@ on:
 jobs:
   analyze:
     name: Analyze
+    if: false  # Disabled - code scanning not enabled for this repository
     runs-on: ubuntu-latest
     permissions:
       actions: read
